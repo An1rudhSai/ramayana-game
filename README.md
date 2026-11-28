@@ -10,7 +10,10 @@ npm install
 npm run dev      # play at http://localhost:5173
 npm run build    # type-check + production build in dist/
 npm test         # Vitest unit tests for Dharma, Mantra, Combat, Dhyana and save data
+npm run deploy   # build and publish dist/ to the gh-pages branch
 ```
+
+**Play it online:** https://an1rudhsai.github.io/ramayana-game/
 
 ## Controls
 
